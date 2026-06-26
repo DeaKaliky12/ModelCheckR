@@ -1,0 +1,33 @@
+Package: ModelCheckR
+Title: Diagnostic Tools for Linear Regression Models
+Version: 0.0.0.9000
+Authors@R: 
+     c(
+      person(
+        "Dea",
+        "Kaliky",
+        email = "23611090@students.uii.ac.id",
+        role = c("aut", "cre")
+      ),
+      person(
+        "Budi",
+        "Santoso",
+        email = "23611094@students.uii.ac.id",
+        role = "aut")
+      )
+Description: Provides diagnostic tools for evaluating
+    linear regression models. The package includes
+    procedures for assessing normality,
+    heteroscedasticity, multicollinearity,
+    influential observations, and overall model
+    assumptions.
+License: MIT + file LICENSE
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.2
+Suggests: 
+    knitr,
+    rmarkdown,
+    testthat (>= 3.0.0)
+VignetteBuilder: knitr
+Config/testthat/edition: 3
