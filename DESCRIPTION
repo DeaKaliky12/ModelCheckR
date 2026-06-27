@@ -10,8 +10,8 @@ Authors@R:
         role = c("aut", "cre")
       ),
       person(
-        "Budi",
-        "Santoso",
+        "Nailul",
+        "Muna",
         email = "23611094@students.uii.ac.id",
         role = "aut")
       )
